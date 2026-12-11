@@ -55,3 +55,26 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
 .flow-step { padding: 12px 16px; background: #f8fafc; border-radius: 8px; margin-top: 10px; border-left: 3px solid var(--gold); }
 
 footer { background: var(--navy); color: #94a3b8; text-align: center; padding: 28px 20px; margin-top: 60px; font-size: 14px; }
+/* 面包屑导航 */
+.breadcrumb { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+.breadcrumb a { color: var(--navy); text-decoration: none; font-weight: 600; }
+.breadcrumb a:hover { color: var(--emerald); }
+
+/* 联系合作表单样式 */
+.contact-form { margin-top: 24px; padding-top: 20px; border-top: 1px dashed #cbd5e1; }
+.form-row { margin-bottom: 14px; }
+.form-row label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; color: var(--navy); }
+.form-row input, .form-row select, .form-row textarea {
+  width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px;
+  font-size: 15px; font-family: inherit;
+}
+.form-row input:focus, .form-row textarea:focus { outline: none; border-color: var(--emerald); }
+
+/* 手机端自适应（屏幕宽度小于 640px 时自动触发） */
+@media (max-width: 640px) {
+  .navbar { padding: 14px 16px; }
+  .nav-links { width: 100%; display: flex; gap: 16px; }
+  .nav-links a { margin-left: 0; font-size: 14px; }
+  .hero { padding: 48px 18px; }
+  .hero h1 { font-size: 24px; }
+}
