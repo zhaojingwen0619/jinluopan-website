@@ -20,11 +20,51 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
 
 /* 首页首屏 Hero */
 .hero { background: linear-gradient(135deg, var(--navy), #0f3443); color: #fff; padding: 72px 24px; text-align: center; }
+.hero-badge {
+  display: inline-block;
+  padding: 5px 16px;
+  border-radius: 99px;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  color: #fbbf24;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
 .hero h1 { font-size: 34px; margin: 0 0 14px; }
 .hero p { max-width: 680px; margin: 0 auto 28px; color: #cbd5e1; font-size: 17px; }
 .btn { display: inline-block; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 6px; }
 .btn-primary { background: var(--emerald); color: #fff; }
 .btn-outline { border: 1px solid var(--gold); color: var(--gold); }
+
+/* 首屏下方核心实力速览条 */
+.highlights-bar {
+  max-width: 1000px;
+  margin: -26px auto 12px;
+  padding: 18px 24px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 26px rgba(11, 29, 51, 0.08);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.highlight-item strong { display: block; color: var(--navy); font-size: 15px; margin-bottom: 2px; }
+.highlight-item span { color: var(--muted); font-size: 13px; }
+
+/* 业务卡片矢量图标徽章 */
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #f0fdf4;
+  border: 1px solid #d1fae5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
 
 /* 内容容器与卡片网格 */
 .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }

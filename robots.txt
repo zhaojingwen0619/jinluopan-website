@@ -1,0 +1,6 @@
+# 搜索引擎爬虫迎宾规则：允许各大搜索引擎完整抓取金罗盘官网所有页面
+User-agent: *
+Allow: /
+
+# 指引搜索引擎自动读取全站多层页面地图
+Sitemap: https://goldencompass.tech/sitemap.xml
