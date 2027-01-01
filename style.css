@@ -117,4 +117,5 @@ footer { background: var(--navy); color: #94a3b8; text-align: center; padding: 2
   .nav-links a { margin-left: 0; font-size: 14px; }
   .hero { padding: 48px 18px; }
   .hero h1 { font-size: 24px; }
+  .highlights-bar { margin: -18px 16px 12px; padding: 16px; }
 }
